@@ -17,7 +17,8 @@ import {
     Lightbulb,
     Palette,
     Code2,
-    Rocket
+    Rocket,
+    ShoppingCart
 } from 'lucide-react';
 
 export const IconMap = {
@@ -39,5 +40,6 @@ export const IconMap = {
     Lightbulb,
     Palette,
     Code2,
-    Rocket
+    Rocket,
+    ShoppingCart
 };

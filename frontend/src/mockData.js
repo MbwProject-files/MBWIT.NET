@@ -2,18 +2,18 @@
 
 export const services = [
   {
-    id: 1,
-    title: "Domain Name Registration",
-    description: "Secure your digital identity with the perfect domain name for your business.",
-    icon: "Globe",
-    link: "domain-registration"
+    id: 10,
+    title: "E-commerce Development",
+    description: "High-performance, scalable online stores to boost your digital sales.",
+    icon: "ShoppingCart",
+    link: "e-commerce"
   },
   {
-    id: 2,
-    title: "Web Hosting",
-    description: "Fast, reliable, and scalable hosting solutions for your website.",
-    icon: "Server",
-    link: "web-hosting"
+    id: 5,
+    title: "Search Engine Optimization",
+    description: "Improving SEO authority by earning high-quality, relevant backlinks from trusted industry and business websites.",
+    icon: "Search",
+    link: "digital-marketing"
   },
   {
     id: 3,
@@ -30,12 +30,36 @@ export const services = [
     link: "digital-marketing"
   },
   {
-    id: 5,
-    title: "Search Engine Optimization",
-    description: "Improving SEO authority by earning high-quality, relevant backlinks from trusted industry and business websites.",
-    icon: "Search",
-    link: "digital-marketing"
+    id: 9,
+    title: "Mobile App Development",
+    description: "Android & iOS apps that connect and engage your customers.",
+    icon: "Smartphone",
+    link: "mobile-app-development"
   },
+  {
+    id: 1,
+    title: "Domain Name Registration",
+    description: "Secure your digital identity with the perfect domain name for your business.",
+    icon: "Globe",
+    link: "domain-registration"
+  },
+  {
+    id: 8,
+    title: "Website & Domain Security",
+    description: "Total protection for your digital assets with SSL and security tools.",
+    icon: "Shield",
+    link: "security"
+  },
+  {
+    id: 2,
+    title: "Web Hosting",
+    description: "Fast, reliable, and scalable hosting solutions for your website.",
+    icon: "Server",
+    link: "web-hosting"
+  },
+
+
+
   // {
   //   id: 6,
   //   title: "Social Media Marketing",
@@ -50,20 +74,9 @@ export const services = [
     icon: "Mail",
     link: "professional-email"
   },
-  {
-    id: 8,
-    title: "Website & Domain Security",
-    description: "Total protection for your digital assets with SSL and security tools.",
-    icon: "Shield",
-    link: "security"
-  },
-  {
-    id: 9,
-    title: "Mobile App Development",
-    description: "Android & iOS apps that connect and engage your customers.",
-    icon: "Smartphone",
-    link: "mobile-app-development"
-  }
+
+
+
 ];
 
 export const services_home = [
@@ -129,7 +142,14 @@ export const services_home = [
     description: "Android & iOS apps that connect and engage your customers.",
     icon: "Smartphone",
     link: "mobile-app-development"
-  }
+  },
+  // {
+  //   id: 10,
+  //   title: "E-commerce Development",
+  //   description: "High-performance, scalable online stores to boost your digital sales.",
+  //   icon: "ShoppingCart",
+  //   link: "e-commerce"
+  // }
 ];
 
 export const stats = [

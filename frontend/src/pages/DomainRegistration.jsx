@@ -765,7 +765,7 @@ const DomainRegistration = () => {
       )}
 
 
-      <Footer />
+      {/* <Footer /> */}
     </div>
   );
 };
